@@ -1,2 +1,2 @@
 # git-Hub
-gmc
+gmg
